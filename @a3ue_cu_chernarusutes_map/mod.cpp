@@ -1,4 +1,4 @@
-name = "[A3UE] RAS Map";
+name = "[A3UE] Chernarus and Utes Map";
 picture = "a3ue_cu.paa";
 actionName = "Website";
 action = "https://github.com/jwoodruff40/A3UE-CU-ChernarusUtes-Map";

@@ -201,6 +201,7 @@ class ScenarioData
 {
 	author="Creep'nCrunch";
 	disabledAI=1;
+	respawn=3;
 	class Header
 	{
 		gameType="ANTI";
@@ -230,7 +231,7 @@ class CustomAttributes
 							class data
 							{
 								singleType="STRING";
-								value="None";
+								value="Counter";
 							};
 						};
 					};

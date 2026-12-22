@@ -1,5 +1,5 @@
 // In map template description.ext use:
-// #include "MissionDescription\master.hpp"
+// #include "missionDescription\master.hpp"
 // Whether order should be maintained is unknown.
 
 #include "..\script_component.hpp"
